@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Annaka Bogenholm</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Inline Styles (from your original) -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --burgundy: #800020;
+      --light-burgundy: #98394f;
+      --off-white: #f8f8f8;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--off-white);
+      min-height: 100vh;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* NAVBAR */
+    .nav-container {
+      background-color: var(--off-white);
+      border-bottom: 1px solid #ddd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: var(--burgundy);
+      text-decoration: none;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: #333;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--burgundy);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: auto;
+      display: block;
+      padding: 28px 0 48px;
+      text-align: center;
+      position: relative;
+    }
+
+    .welcome-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: var(--burgundy);
+      line-height: 1.2;
+    }
+
+    /* Larger, prominent welcome heading used on the page */
+    #welcome-heading {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--burgundy);
+      font-size: 3.8rem; /* larger for emphasis */
+      line-height: 1.08;
+      margin: 6px 0;
+    }
+
+    .intro {
+      font-size: 1.25rem; /* larger intro paragraph */
+      color: #444;
+      margin-top: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #373737;
+      margin-bottom: 40px;
+      font-weight: 300;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-button,
+    .btn {
+      display: inline-block;
+      padding: 12px 35px;
+      background-color: transparent;
+      color: var(--burgundy);
+      text-decoration: none;
+      border: 1px solid var(--burgundy);
+      font-weight: 400;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+    }
+
+    .cta-button:hover,
+    .btn:hover {
+      background-color: var(--burgundy);
+      color: var(--off-white);
+    }
+
+    .accent-line {
+      width: 50px;
+      height: 1px;
+      background-color: var(--burgundy);
+      margin: 30px auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .welcome-text {
+        font-size: 2.5rem;
+      }
+      .subtitle {
+        font-size: 1rem;
+      }
+      #welcome-heading { font-size: 2.2rem; }
+      .intro { font-size: 1.05rem; }
+    }
+    /* HOBBIES: image left, text right on wide screens; stack on small screens */
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--burgundy);
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .hobbies {
+      display: grid;
+      gap: 18px;
+    }
+
+    .hobby {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      border: 1px solid #eee;
+      padding: 14px;
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .hobby img {
+      width: 400px;
+      max-width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .hobby h3 {
+      font-weight: 700; /* bold */
+      margin: 0 0 6px 0;
+      color: var(--burgundy);
+    }
+
+    .hobby p { margin: 0; color: #444; }
+
+    @media (max-width: 640px) {
+      .hobby { flex-direction: column; align-items: stretch; }
+      .hobby img { width: 100%; height: 200px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <div class="nav-container">
+    <nav class="navbar container">
+      <a href="index.html" class="nav-logo">Annaka Bogenholm</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+        <li><a href="discover.html" class="nav-link">Discover UMD</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="game.html" class="nav-link">Game</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+        <div class="grad-hero" style="position:relative;margin-bottom:18px;">
+          <!-- left floral (SVG background) -->
+          <div class="floral-side left" aria-hidden="true" style="position:absolute;top:50%;left:-48px;transform:translateY(-50%);width:96px;height:192px;background-size:contain;background-repeat:no-repeat;opacity:0.95;background-image:url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 300\'%3E%3Cpath d=\'M50,0 Q70,75 30,150 T50,300\' fill=\'none\' stroke=\'%23800020\' stroke-width=\'3\'/%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'5\' fill=\'%23f8d7da\'/%3E%3Ccircle cx=\'30\' cy=\'150\' r=\'5\' fill=\'%23800020\'/%3E%3Ccircle cx=\'50\' cy=\'250\' r=\'5\' fill=\'%23f8d7da\'/%3E%3C/svg%3E')"></div>
+        
+          <!-- graduation picture (existing file is gradpic.JPG) -->
+          <img src="media/images/gradpic.JPG" alt="Graduation photo" style="width:500px;object-fit:cover;border-radius:6px;display:block;margin:0 auto;" />
+
+          <!-- right floral mirrored -->
+          <div class="floral-side right" aria-hidden="true" style="position:absolute;top:50%;right:-48px;transform:translateY(-50%) scaleX(-1);width:96px;height:192px;background-size:contain;background-repeat:no-repeat;opacity:0.95;background-image:url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 300\'%3E%3Cpath d=\'M50,0 Q70,75 30,150 T50,300\' fill=\'none\' stroke=\'%23800020\' stroke-width=\'3\'/%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'5\' fill=\'%23f8d7da\'/%3E%3Ccircle cx=\'30\' cy=\'150\' r=\'5\' fill=\'%23800020\'/%3E%3Ccircle cx=\'50\' cy=\'250\' r=\'5\' fill=\'%23f8d7da\'/%3E%3C/svg%3E')"></div>
+        </div>
+
+        <div style="max-width:780px;margin:0 auto;text-align:center;">
+          <h1 id="welcome-heading" style="color:var(--burgundy);font-family:'Cormorant Garamond',serif;font-size:2.6rem;margin:6px 0">Welcome to My Website</h1>
+          <p class="intro">I'm Annaka Bogenholm, a student at the University of Minnesota Duluth pursuing a major in Entrepreneurship. I plan to go into real estate development and build people's dream homes!</p>
+
+          <div class="video" aria-label="Welcome video" style="margin-top:20px;">
+            <video controls poster="" preload="metadata" style="width:100%;border-radius:8px;">
+              <source src="media/videos/MIS intro video.mp4" type="video/mp4">
+              <!-- Replace welcome-video.mp4 with your recorded intro video -->
+              Your browser does not support embedded video.
+            </video>
+          </div>
+    </div>
+  </section>
+
+  <!-- Hobbies Preview -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">My Hobbies</h2>
+      <div class="hobbies">
+        <article class="hobby">
+          <img src="media/images/dogflowers.jpg" alt="Walking with dogs" />
+          <div class="hobby-text">
+            <h3>Walks with my dogs</h3>
+            <p>One of my favorite hobbies is going on walks with my two golden retrievers Cece and Stella. They are full sisters and they’re the sweetest pups ever! I love to take them on walks on the dirt roads around my house back at home. When they are up in Duluth we love to go for a long walk on the canal. This is one of my favorite hobbies not only because I get to spend time with my dogs, but going on walks also clears my mind. It allows me to slow down and get some time away from my busy schedule.</p>
+          </div>
+        </article>
+
+        <article class="hobby">
+          <img src="media/images/plane.jpg" alt="Traveling" />
+          <div class="hobby-text">
+            <h3>Travel</h3>
+            <p>Traveling has always been a major part of my life. I have been blessed with opportunities to see the world with my family and through school. I have been to many places but there is still so much to see. I believe travel is important for everyone because it allows you to learn new perspectives, experience different ways of life, and in return help you to find yourself. I hope to continue to travel throughout my life and see as much of the world I can.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Annaka Bogenholm. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

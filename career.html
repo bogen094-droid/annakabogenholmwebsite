@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career | Annaka Bogenholm</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --burgundy: #800020;
+            --light-burgundy: #98394f;
+            --off-white: #f8f8f8;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--off-white);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* NAVBAR */
+        .nav-container {
+            background-color: var(--off-white);
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            color: var(--burgundy);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--burgundy);
+        }
+
+        .nav-link.active {
+            color: var(--burgundy);
+            font-weight: 600;
+            border-bottom: 2px solid var(--burgundy);
+        }
+
+        /* MAIN CONTENT */
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 2.5rem;
+            margin: 40px 0 30px;
+            text-align: center;
+        }
+
+        /* --- Career Page Specific Styles (Themed) --- */
+        .company-card {
+            background: #fff;
+            padding: 24px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            margin-bottom: 28px;
+        }
+
+        .company-logo {
+            /* === UPDATED STYLES FOR LARGER AND CENTERED IMAGES === */
+            max-width: 300px; /* Make the image larger */
+            width: 100%; /* Ensure it's responsive */
+            height: auto;
+            display: block; /* Make it a block element to center with margin */
+            margin: 0 auto 1.5rem; /* Center horizontally and add bottom margin */
+        }
+
+        .company-info h2 {
+            color: var(--burgundy);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            text-align: center; /* Center the company name */
+        }
+        
+        .company-info h3 {
+            color: var(--burgundy);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-details {
+            background-color: var(--off-white);
+            padding: 1rem;
+            border-radius: 4px;
+            margin: 1rem 0;
+        }
+        
+        .company-info p {
+             font-size: 1rem;
+             margin-bottom: 8px;
+        }
+
+        .skills-match {
+            margin-top: 1rem;
+        }
+        
+        .interest-explanation {
+            font-style: italic;
+            color: #444; /* Matched to theme */
+            margin: 1rem 0;
+            padding-left: 1rem;
+            border-left: 3px solid var(--burgundy); /* Matched to theme */
+        }
+        /* --- End of Career Styles --- */
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            .nav-menu {
+                gap: 10px;
+                font-size: 0.9rem;
+            }
+            .company-logo {
+                max-width: 200px; /* Adjust for smaller screens if needed */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-container">
+        <nav class="navbar container">
+            <a href="index.html" class="nav-logo">Annaka Bogenholm</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover UMD</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="career.html" class="nav-link active">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+            </ul>
+            </nav>
+    </div>
+
+    <main class="container">
+        <h1 class="section-title">Career Interests</h1>
+        
+        <div class="company-card">
+            <img src="media/images/tollbrothers.png" alt="Company 1 Logo" class="company-logo">
+            <div class="company-info">
+                <h2>Toll Brothers</h2>
+                <div class="contact-details">
+                    <p><strong>Location - Headquarters:</strong> Toll Brothers, Inc., 1140 Virginia Drive, Fort Washington, PA 19034.</p>
+                    <p><strong>Website:</strong> <a href="https://www.tollbrothers.com/about" target="_blank">https://www.tollbrothers.com/about</a></p>
+                    <p><strong>Contact:</strong> <a href="mailto:afreitas@tollbrothersinc.com">afreitas@tollbrothersinc.com</a></p>
+                </div>
+                <h3>Why This Company?</h3>
+                <p>Toll Brothers would be an ideal place for me to work because they are a leader in luxury homebuilding. I would love the opportunity to learn from a company with such strong standards, structured projects, and a commitment to craftsmanship. Being part of a company that consistently creates beautiful, well designed homes fits perfectly with my passion for bringing people's dream homes to life.</p>
+                <h3>Why I Would be Qualified</h3>
+                <p>I am qualified for a role at Toll Brothers because I am highly motivated to learn construction management. I am committed to quality work, and I have a strong interest in both the design and building sides of residential development. I’m also someone who naturally takes initiative, communicates clearly, and enjoys working as part of a team. These skills are essential for coordinating subcontractors, helping manage projects, and ensuring builds stay on schedule. My passion for learning every stage of the homebuilding process makes me a strong fit for an entry level or early career role where I can grow quickly.</p>
+                <div class="skills-match">
+                    <h3>Align with Future Career</h3>
+                    <p>Working at Toll Brothers aligns with my future goals because it will give me firsthand experience with large scale construction processes, project leadership, scheduling, budgeting, and client communication. These are all skills I will need to eventually start my own construction company. The structured environment and exposure to high end residential building will help me build a strong foundation in the real estate industry. Along with preparing me to one day lead my own team and build custom homes for my own clients.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="company-card">
+            <img src="media/images/alairhomes.png" alt="Company 1 Logo" class="company-logo">
+            <div class="company-info">
+                <h2>Alair Homes</h2>
+                <div class="contact-details">
+                    <p><strong>Location - Headquarters:</strong> 96 Wallace St Nanaimo, British Columbia, V9R 0E2, Canada</p>
+                    <p><strong>Website:</strong> <a href="https://alairhomes.com/" target="_blank">https://alairhomes.com/</a></p>
+                    <p><strong>Contact:</strong> <a href="mailto:clientcare@alairhomes.com">clientcare@alairhomes.com</a></p>
+                </div>
+                <h3>Why This Company?</h3>
+                <p>I want to work at Alair Homes because their design build model fits with my passion for creating custom home designs and overseeing the construction process to bring those designs to life. I really like their commitment to quality personalized building and service. Working for a company that treats each home as a unique project would give me the creative and hands on experience I'm looking for.</p>
+                <h3>Why I Would be Qualified</h3>
+                <p>I believe I am well suited for a role at Alair Homes because I am interested in both design and construction. I bring strong leadership potential, problem solving skills, and a willingness to learn from every part of the process. My ability to communicate effectively, work collaboratively, and pay close attention to detail will help me succeed in coordinating design teams, construction crews, and client expectations. I have a goal of eventually managing big home projects and Alair would help me fulfill it.</p>
+                <div class="skills-match">
+                    <h3>Align with Future Career</h3>
+                    <p>Working at Alair Homes closely aligns with my future career goals because it will allow me to build a skill set in both architectural design and residential construction. I will gain real world experience by learning their design building process, participating in client consultations, and managing construction projects. This will help me gain real world experience that I can later apply when starting my own construction company. The exposure to custom home projects and client focused culture at Alair will provide a strong foundation for running my own business one day.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Annaka Bogenholm. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

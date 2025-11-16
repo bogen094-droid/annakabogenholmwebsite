@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover UMD | Annaka Bogenholm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --burgundy: #800020;
+            --light-burgundy: #98394f;
+            --off-white: #f8f8f8;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--off-white);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* NAVBAR */
+        .nav-container {
+            background-color: var(--off-white);
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            color: var(--burgundy);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--burgundy);
+        }
+
+        /* MAIN CONTENT */
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 2.5rem;
+            margin: 40px 0 30px;
+            text-align: center;
+        }
+
+        .subsection-title {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 2rem;
+            margin: 30px 0 20px;
+        }
+
+        /* Campus Highlights */
+        .campus-highlight {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+
+        .campus-highlight:hover {
+            transform: translateY(-5px);
+        }
+
+        .campus-highlight h2 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .campus-highlight h3 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 1.4rem;
+            margin: 15px 0 10px;
+        }
+
+        /* Video Container */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            margin: 30px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Images */
+        .highlight-image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 6px;
+            margin: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        /* Testimonial */
+        .testimonial {
+            font-style: italic;
+            color: var(--burgundy);
+            font-size: 1.1rem;
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 3px solid var(--burgundy);
+            background-color: rgba(128, 0, 32, 0.05);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            .subsection-title {
+                font-size: 1.6rem;
+            }
+            .campus-highlight {
+                padding: 20px;
+            }
+            .nav-menu {
+                gap: 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="nav-container">
+        <nav class="navbar container">
+            <a href="index.html" class="nav-logo">Annaka Bogenholm</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover UMD</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1 class="section-title">Discover UMD & Duluth</h1>
+        
+        <!-- Why UMD Section -->
+        <div class="campus-highlight">
+            <h2>Why I Chose UMD</h2>
+            <p>When making my decision to go to UMD the deciding factor was the cost. I wanted to make a financially responsible decision and through scholarships UMD was the smartest choice. Duluth also has a good business school with really good opportunities and connections. Lastly, Duluth gave me the opportunity to be a collegiate athlete and participate in track and field.</p>
+        </div>
+
+        <!-- UMD Marketing Video -->
+        <div class="video" aria-label="discover video" style="margin-top:20px;">
+            <video controls poster="" preload="metadata" style="width:100%;border-radius:8px;">
+              <source src="media/videos/discovervideo.mp4" type="video/mp4">
+              <!-- Replace discover-video.mp4 with your recorded intro video -->
+            </video>
+          </div>
+        <!-- Duluth Area Highlights -->
+        <h2 class="subsection-title">Favorite Part of Duluth</h2>
+        <div class="campus-highlight">
+            <p>I grew up pretty close to Duluth so by going to UMD I am able to be close to my family and be in an environment I am comfortable with. One of my hobbies is walking my dogs so of course my favorite place in Duluth is the board walk. Being able to walk along the water and watch the sunset helps me relieve my stress after a busy day. Along with this Canal is such a fun place. I love going to restaurants down there with my family and friends.</p>
+            
+            <div style="text-align: center; margin: 20px 0;">
+                <img src="media/images/lakesuperiorboats.JPG" alt="Duluth Scenery" class="highlight-image" style="max-width: 90%; width: auto; display: block; margin: 0 auto;">
+            </div>
+        </div>
+<!-- Campus Experience -->
+        <h2 class="subsection-title">Campus Highlights</h2>
+        <div class="campus-highlight">
+            <h3>My UMD Journey</h3>
+            <p>I am so happy with my experience at UMD so far. I am blessed to have such a great support system up here. Duluth has given me so many friends and memories that I will have with me for the rest of my life. I have so many favorite memories on campus.</p>
+        </div>
+              <!-- Football Games -->
+        <div class="grid grid-3">
+            <div class="campus-highlight">
+                <h3>Sporting Events</h3>
+                    <p>In the fall football and volleyball games are super fun to go to with my friends!</p>
+                    <img src="media/images/grouptailgate.JPG" alt="tailgate game at UMD" class="highlight-image">
+                    <img src="media/images/footballgame.jpg" alt="football game at UMD" class="highlight-image">
+                    <p>During the winter time I love to go to UMD Hockey and basketball games with my family and friends.</p>
+                       <img src="media/images/hockeygame.jpg" alt="hockeygame" class="highlight-image">
+                </div>
+            </div>
+            <!-- Track and Field -->
+        <div class="grid grid-3">
+            <div class="campus-highlight">
+                <h3>Track and Field</h3>
+                    <p>UMD gave me the opportunity to be a collegiate athlete. I am on the Track and Field team here at UMD. Being a part of this team is one of the best decisions I have ever made. I am so thankful for all my teammates and coaches! </p>
+                    <img src="media/images/trackgroup.jpg" alt="track friends" class="highlight-image">
+                    <p>I am a thrower, so my events are shotput, hammer, weight throw, and discus. Hammer and Shotput are my favorite! I love throwing because it is a way for me to destress and work at something that I love.</p>
+                    <img src="media/images/shotput.jpg" alt="throwing" class="highlight-image">
+                </div>
+            </div>
+        </div>        <!-- Club Activities -->
+        <div class="campus-highlight">
+            <h3>Club Events</h3>
+            <p>Going to different club meetings and events are one of my favorite ways to be active on campus.</p>
+            <img src="media/images/clubevent.jpg" alt="Club event at UMD" class="highlight-image">
+            <p>I am the Vice President of UMD Colleges Against Cancer. I love being a part of this club because we raise money for the American Cancer Society and I think it is incredibly important to spread awareness about cancer! In order to do that we plan events and fundraisers that are always super fun! In October we raised money by tinseling students' hair and tabling at a volleyball game!</p>
+            <img src="media/images/tinsel.jpg" alt="Tinsel fundraising event" class="highlight-image">
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Annaka Bogenholm. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

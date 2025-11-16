@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Annaka Bogenholm</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --burgundy: #800020;
+            --light-burgundy: #98394f;
+            --off-white: #f8f8f8;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--off-white);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* NAVBAR */
+        .nav-container {
+            background-color: var(--off-white);
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            color: var(--burgundy);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--burgundy);
+        }
+
+        /* ADDED: Style for the active navigation link */
+        .nav-link.active {
+            color: var(--burgundy);
+            font-weight: 600;
+            border-bottom: 2px solid var(--burgundy);
+        }
+
+        /* MAIN CONTENT */
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--burgundy);
+            font-size: 2.5rem;
+            margin: 40px 0 30px;
+            text-align: center;
+        }
+
+        /* RESUME-SPECIFIC STYLES (using hobbies' theme) */
+        .resume-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .intro {
+            font-size: 1.1rem; /* Slightly smaller than your inline style for consistency */
+            line-height: 1.7;
+        }
+        .download-resume {
+            margin: 24px 0;
+        }
+        
+        /* This is your .btn class from the inline styles */
+        .btn {
+            background-color: var(--burgundy);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: var(--light-burgundy);
+        }
+
+        .resume-section {
+            background: #fff;
+            padding: 24px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            margin-bottom: 28px;
+        }
+        
+        .resume-section h3 {
+            color: var(--burgundy);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            margin-bottom: 4px;
+        }
+        
+        .resume-section .date {
+            color: #800020; /* Darker than gray */
+            font-size: 1rem;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .resume-section p, .resume-section li {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        
+        .resume-section ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            .nav-menu {
+                gap: 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+    </head>
+<body>
+     <div class="nav-container">
+        <nav class="navbar container">
+            <a href="index.html" class="nav-logo">Annaka Bogenholm</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover UMD</a></li>
+                <li><a href="resume.html" class="nav-link active">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+            </ul>
+        </nav>
+    </div>
+
+        <main class="container">
+            <h1 class="section-title">Resume</h1>
+            <div class="resume-header">
+                 <img src="media/images/headshot.jpeg" alt="Annaka Bogenholm headshot" style="width:150px;height:185px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,0.10);margin-bottom:18px;" />
+                <p class="intro">Annaka Bogenholm<br>Email: annakabogenholm@gmail.com | Phone: (218)-565-2554<br>Location: Duluth, MN</p>
+                <div class="download-resume">
+                    <a href="media/Resume 2025 .pdf" class="btn" download>Download PDF Resume</a>
+                </div>
+            </div>
+
+            <h2 class="section-title">Education</h2>
+            <div class="resume-section">
+                <h3>University of Minnesota Duluth</h3>
+                <div class="date">Expected Graduation: 2028</div>
+                <p>Bachelor of Business Administration</p>
+                <p>GPA: 3.9</p>
+                <p>Currently a Sophomore pursuing a degree in Entrepreneurship</p>
+            </div>
+
+            <h2 class="section-title">Experience</h2>
+            <div class="resume-section">
+                <h3>Safe Transitions, Cloquet, MN — Mental Health Worker</h3>
+                <div class="date">June 2023 - Present</div>
+                <ul>
+                    <li>Supervise and care for adults with mental illness to help them work towards living independently. Duties include passing medications, accompanying clients to appointments and activities, assisting with daily living tasks, and helping clients regulate their emotions.</li>
+                </ul>
+            </div>
+            <div class="resume-section">
+                <h3>Bogenholm Properties, LLC, Moose Lake, MN — Property Maintenance</h3>
+                <div class="date">June 2020 - Present</div>
+                <ul>
+                    <li>Responsible for maintaining  vacation rental properties. Tasks include cleaning, lawn care, snow removal, and preparing properties for guests.</li>
+                </ul>
+            </div>
+            <div class="resume-section">
+                <h3>Bogenholm Farm, Moose Lake, MN — Cattle Rancher</h3>
+                <div class="date">July 2018 - Present</div>
+                <ul>
+                    <li>Raising and selling Black Angus beef cattle. Duties include the sale of beef, feeding, vaccinating, calving and general care of the herd.</li>
+                </ul>
+            </div>
+            <div class="resume-section">
+                <h3>Rustic Dinner, Barnum, MN — Busser</h3>
+                <div class="date">June 2022 - June 2023</div>
+                <ul>
+                    <li>Responsibilities included cleaning tables, washing dishes, running plates, preparing food, and interacting with guests.</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Achievements</h2>
+            <div class="resume-section">
+                <ul>
+                    <li>Vice President of Colleges Against Cancer</li>
+                    <li>Student Athlete (Track and Field)</li>
+                    <li>Deans List- fall 2024, Spring 2025</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Skills</h2>
+            <div class="resume-section">
+                <ul>
+                    <li>Communication - I have worked in many different conditions around a variety of people. Through that I have learned how to effectively communicate in an individual and team environment. Being a mental health worker I have had to calm down clients and carefully explain situations in an easy and digestible way. Along with that I have worked in many team environments through sports and being a club officer in college. I have learned through those experiences how to work closely and effectively with a big group of different people.   </li>
+                    <li>Leadership - Throughout my life I have been a part of many teams. From sports to officer positions I have always held a leadership role. I've learned how to work with and organize a team to perform to its best abilities. On a more personal level I have always been good at finding people's strengths and utilize them to complete a goal in the best way possible. </li>
+                    <li>Organization - Having such a busy schedule, and doing as many activities as I can, has taught me how to be organized. I need to be able to keep a schedule and delegate responsibilities easily. Through my time at college I have gotten very good at staying organized to ensure I don't miss a deadline, forget a task, or be late to a practice or lift.</li>
+                </ul>
+            </div>
+        </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Annaka Bogenholm. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
